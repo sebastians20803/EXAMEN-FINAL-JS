@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acme School</title>
+    <link rel="stylesheet" href="./styleFundamentos.css">
+</head>
+
+<body>
+    <header>
+        <div class="logoAcme">
+            <img src="./AcmeSchool.png" alt="Logo Acme School" class="acme">
+        </div>
+        <nav class="nav">
+            <a href="/indexMain.html">Resolver examen</a>
+            <a href="../Login/login.html">Login</a>
+        </nav>
+
+        <div class="access">
+            <h1>Acceso público</h1>
+        </div>
+    </header>
+
+    <main class="contenedor">
+    <div class="card-examen">
+
+        <h1 id="tituloExamen">Fundamentos de JavaScript</h1>
+
+        <p class="descripcion">
+            Antes de iniciar, registra los datos que quedarán asociados a tus respuestas.
+        </p>
+
+        <form>
+            <div class="campo">
+                <label for="identificacion">Número de Identificación:</label>
+                <input type="text" id="identificacion" placeholder="Escribe tu Número de Identificación"/>
+                <span id="errorIdentificacion" class="error"></span>
+            </div>
+
+
+            <div class="acciones">
+                <nav>
+                <a href="#" onclick="validarInputs()">Iniciar Examen</a>
+                <a href="../indexMain.html">Volver</a>
+                </nav>
+            </div>
+        </form>
+
+        </div>
+    </main>
+    <script src="./appFundamentos.js"></script>
+</body>
+</html>
